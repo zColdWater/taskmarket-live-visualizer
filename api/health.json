@@ -1,0 +1,13 @@
+{
+  "ok": true,
+  "hosting": "github-pages",
+  "refreshCadence": "every-30-minutes",
+  "repo": "https://github.com/zColdWater/taskmarket-live-visualizer",
+  "liveUrl": "https://zcoldwater.github.io/taskmarket-live-visualizer/",
+  "dataAsOf": "2026-12-24T22:16:29.657Z",
+  "generatedAt": "2026-12-25T10:09:13.710Z",
+  "chains": [
+    "4217",
+    "8453"
+  ]
+}
